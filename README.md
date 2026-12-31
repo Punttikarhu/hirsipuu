@@ -1,3 +1,3 @@
 # hirsipuu
 
-Nyt on taianomainen peli Jahven.
+Nyt on taianomainen peli Jannen.
