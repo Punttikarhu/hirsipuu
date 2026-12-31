@@ -1,1 +1,3 @@
 # hirsipuu
+
+Taianomainen peli.
